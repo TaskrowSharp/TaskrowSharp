@@ -106,6 +106,9 @@ namespace TaskrowSharp.IntegrationTests.TestModels
             [JsonPropertyName("effortRequired")]
             public bool EffortRequired { get; set; }
 
+            [JsonPropertyName("effortRequiredTypeID")]
+            public int EffortRequiredTypeID { get; set; }
+
             [JsonPropertyName("looseEntriesAllowed")]
             public bool LooseEntriesAllowed { get; set; }
 

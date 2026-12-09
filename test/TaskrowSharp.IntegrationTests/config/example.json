@@ -51,6 +51,7 @@
 		"healthReference": 0,
 		"isPrivate": false,
 		"effortRequired": false,
+		"effortRequiredTypeID": 1,
 		"looseEntriesAllowed": false,
 		"deliverableRequired": false,
 		"requestDeliveryEnforceabilityID": 1,

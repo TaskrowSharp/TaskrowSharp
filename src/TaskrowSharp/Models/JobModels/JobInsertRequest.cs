@@ -13,6 +13,7 @@ public class JobInsertRequest
     public int HealthReference { get; set; }
     public bool IsPrivate { get; set; }
     public bool EffortRequired { get; set; }
+    public int EffortRequiredTypeID { get; set; }
     public bool LooseEntriesAllowed { get; set; }
     public bool DeliverableRequired { get; set; }
     public int RequestDeliveryEnforceabilityID { get; set; }
@@ -35,6 +36,7 @@ public class JobInsertRequest
         int healthReference,
         bool isPrivate,
         bool effortRequired,
+        int effortRequiredTypeID,
         bool looseEntriesAllowed,
         bool deliverableRequired,
         int requestDeliveryEnforceabilityID,
@@ -52,6 +54,7 @@ public class JobInsertRequest
         HealthReference = healthReference;
         IsPrivate = isPrivate;
         EffortRequired = effortRequired;
+        EffortRequiredTypeID = effortRequiredTypeID;
         LooseEntriesAllowed = looseEntriesAllowed;
         DeliverableRequired = deliverableRequired;
         RequestDeliveryEnforceabilityID = requestDeliveryEnforceabilityID;
@@ -71,6 +74,7 @@ public class JobInsertRequest
         int healthReference,
         bool isPrivate,
         bool effortRequired,
+        int effortRequiredTypeID,
         bool looseEntriesAllowed,
         bool deliverableRequired,
         int requestDeliveryEnforceabilityID,
@@ -91,6 +95,7 @@ public class JobInsertRequest
         HealthReference = healthReference;
         IsPrivate = isPrivate;
         EffortRequired = effortRequired;
+        EffortRequiredTypeID = effortRequiredTypeID;
         LooseEntriesAllowed = looseEntriesAllowed;
         DeliverableRequired = deliverableRequired;
         RequestDeliveryEnforceabilityID = requestDeliveryEnforceabilityID;

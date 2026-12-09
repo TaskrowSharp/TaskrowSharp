@@ -95,6 +95,7 @@ public class JobTests : BaseTest
             healthReference: jobInsertData.HealthReference,
             isPrivate: jobInsertData.IsPrivate,
             effortRequired: jobInsertData.EffortRequired,
+            effortRequiredTypeID: jobInsertData.EffortRequiredTypeID,
             looseEntriesAllowed: jobInsertData.LooseEntriesAllowed,
             deliverableRequired: jobInsertData.DeliverableRequired,
             requestDeliveryEnforceabilityID: jobInsertData.RequestDeliveryEnforceabilityID,
