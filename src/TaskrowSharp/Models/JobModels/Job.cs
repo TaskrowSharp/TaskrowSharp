@@ -1,4 +1,7 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
+using System.Text.Json.Serialization;
+using TaskrowSharp.JsonConverters;
 using TaskrowSharp.Models.ClientModels;
 using TaskrowSharp.Models.UserModels;
 
@@ -19,7 +22,8 @@ public class Job
     public string TypeName { get; set; }
     public int JobStatusID { get; set; }
     public int PipelineID { get; set; }
-    public string CreationDate { get; set; }
+    [JsonConverter(typeof(DateTimeTaskrowFormatJsonConverter))]
+    public DateTimeOffset CreationDate { get; set; }
     public UserReference CreationUser { get; set; }
     public string LastModificationDate { get; set; }
     public UserReference LastModificationUser { get; set; }
